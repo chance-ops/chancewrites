@@ -1,0 +1,223 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChanceWrites — SEO Blogs That Rank</title>
+  <meta name="description" content="ChanceWrites — SEO Blogs That Rank — Fast, Friendly, Effective blog writing services." />
+  <!-- Tailwind CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- NAV -->
+  <nav class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-blue-700 rounded-md flex items-center justify-center text-white font-bold">CW</div>
+          <div>
+            <a href="index.html" class="text-lg font-semibold">ChanceWrites</a>
+            <div class="text-sm text-gray-500">SEO Blogs That Rank — and Read Beautifully.</div>
+          </div>
+        </div>
+        <div class="hidden md:flex items-center gap-6">
+          <div id="portfolio"><a href="#portfolio" class="text-gray-700 hover:text-blue-700">Portfolio</a></div>
+          <div id="contact"><a href="#contact" class="text-gray-700 hover:text-blue-700">Contact</a></div>
+          <a href="https://www.fiverr.com/s/akKrRAG" target="_blank" class="px-4 py-2 bg-blue-700 text-white rounded-md">Hire on Fiverr</a>
+        </div>
+        <div class="md:hidden">
+          <button id="menuBtn" class="p-2 rounded-md bg-gray-100">☰</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-10">
+    <div class="md:w-1/2">
+      <h1 class="text-4xl font-extrabold mb-4">ChanceWrites</h1>
+      <p class="text-xl text-gray-700 mb-6">SEO Blogs That Rank — and Read Beautifully.</p>
+      <p class="mb-6">I combine data-driven SEO with human editing to deliver blog posts that attract traffic and convert readers. Fast turnarounds, transparent workflow, and a focus on results.</p>
+      <div class="flex gap-3">
+        <a href="https://www.fiverr.com/s/akKrRAG" target="_blank" class="px-5 py-3 bg-blue-700 text-white rounded-md">Hire on Fiverr</a>
+        <a href="contact.html" class="px-5 py-3 border border-blue-700 text-blue-700 rounded-md">Contact</a>
+      </div>
+      <div class="mt-6 text-sm text-gray-500">WhatsApp: <a href="https://wa.me/919355612700" class="text-blue-600">+91 93556 12700</a></div>
+    </div>
+    <div class="md:w-1/2">
+      <div class="bg-white rounded-2xl shadow-md p-6">
+        <h3 class="text-lg font-semibold mb-2">What I Offer</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li>✅ SEO-optimized blog posts (500–1,500+ words)</li>
+          <li>✅ Human-reviewed, Grammarly-checked</li>
+          <li>✅ Delivered in DOCX / PDF / TXT</li>
+          <li>✅ Fast turnaround & clear communication</li>
+        </ul>
+        <div class="mt-4 text-sm text-gray-500">Packages start at $30. <a href="portfolio.html" class="text-blue-600">See samples</a>.</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- FOOTER -->
+  <footer class="bg-white mt-20 py-8">
+    <div class="max-w-6xl mx-auto px-6 text-sm text-gray-500 flex justify-between">
+      <div>© ChanceWrites</div>
+      <div>Made with ❤️ • <a href="https://www.fiverr.com/s/akKrRAG" class="text-blue-600">Hire me on Fiverr</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    if(menuBtn){
+      menuBtn.addEventListener('click', ()=>{
+        const isOpen = document.querySelector('#mobileMenu');
+        if(isOpen){ isOpen.remove(); return; }
+        const menu = document.createElement('div');
+        menu.id = 'mobileMenu';
+        menu.className = 'absolute top-20 right-6 bg-white shadow rounded-md p-4';
+        menu.innerHTML = `
+          <a href=\"portfolio.html\" class=\"block py-2\">Portfolio</a>
+          <a href=\"contact.html\" class=\"block py-2\">Contact</a>
+          <a href=\"https://www.fiverr.com/s/akKrRAG\" target=\"_blank\" class=\"block py-2 text-blue-600\">Hire on Fiverr</a>
+        `;
+        document.body.appendChild(menu);
+      });
+    }
+  </script>
+</body>
+</html>
+
+
+<!-- FILE: portfolio.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — ChanceWrites</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <nav class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="font-semibold">ChanceWrites</a>
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="text-gray-700">Home</a>
+        <a href="contact.html" class="text-gray-700">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold mb-6">Portfolio</h1>
+
+    <p class="text-gray-600 mb-6">Below are sample blog drafts and client deliveries.</p>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Example sample card (copy/paste this block for more samples) -->
+      <article class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-xl font-semibold">How Nature Boosts Your Health</h2>
+        <p class="text-sm text-gray-500">500 words • Health • Delivered as PDF</p>
+        <p class="mt-3 text-gray-700">A friendly, research-backed article exploring how exposure to nature improves physical and mental well-being. Includes actionable tips and references.</p>
+        <div class="mt-4 flex gap-3">
+          <a href="/output/health.pdf" class="text-blue-600">Download PDF</a>
+          <a href="/output/health.docx" class="text-blue-600">Download DOCX</a>
+        </div>
+      </article>
+
+      <!-- Placeholder card -->
+      <article class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-xl font-semibold">Productivity Hacks That Work</h2>
+        <p class="text-sm text-gray-500">1,000 words • Productivity • Example</p>
+        <p class="mt-3 text-gray-700">A lively blog post giving readers actionable productivity techniques they can implement today.</p>
+        <div class="mt-4 flex gap-3">
+          <a href="/output/Productivity_Hacks" class="text-blue-600">Download PDF</a>
+          <a href="/output/Productivity_Hacks.pdf" class="text-blue-600">Download DOCX</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="mt-10 text-sm text-gray-500">Tip: Just Get The Best SEO blog With One Click On That Blue Button And Let's Get This Party Started!!! </div>
+  </main>
+
+  <footer class="bg-white py-6">
+    <div class="max-w-6xl mx-auto px-6 text-sm text-gray-500">© ChanceWrites</div>
+  </footer>
+</body>
+</html>
+
+
+<!-- FILE: contact.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — ChanceWrites</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <nav class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="font-semibold">ChanceWrites</a>
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="text-gray-700">Home</a>
+        <a href="portfolio.html" class="text-gray-700">Portfolio</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold mb-4">Contact</h1>
+    <p class="text-gray-600 mb-6">Want to work together? Reach out via Fiverr or WhatsApp — I respond quickly.</p>
+
+    <div class="bg-white rounded-lg shadow p-6">
+      <h2 class="font-semibold mb-2">Quick Contact</h2>
+      <ul class="text-sm text-gray-700 space-y-2">
+        <li><strong>Fiverr:</strong> <a href="https://www.fiverr.com/s/akKrRAG" target="_blank" class="text-blue-600">Hire me on Fiverr</a></li>
+        <li><strong>WhatsApp:</strong> <a href="https://wa.me/919355612700" class="text-blue-600">+91 93556 12700</a></li>
+        <li><strong>Email:</strong> <a href="mailto:chanceryan001@gmail.com" class="text-blue-600">chanceryan001@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="mt-6">
+      <h2 class="font-semibold mb-2">Message Me</h2>
+      <form action="mailto:chance@example.com" method="post" enctype="text/plain" class="space-y-3">
+        <input type="text" name="name" placeholder="Your name" class="w-full border rounded px-3 py-2" required />
+        <input type="email" name="email" placeholder="Your email" class="w-full border rounded px-3 py-2" required />
+        <textarea name="message" rows="5" placeholder="Tell me about your project" class="w-full border rounded px-3 py-2" required></textarea>
+        <div class="flex gap-3">
+          <button type="submit" class="px-4 py-2 bg-blue-700 text-white rounded">Send Message</button>
+          <a href="https://www.fiverr.com/s/akKrRAG" target="_blank" class="px-4 py-2 border rounded text-blue-700">Hire on Fiverr</a>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="bg-white py-6">
+    <div class="max-w-6xl mx-auto px-6 text-sm text-gray-500">© ChanceWrites</div>
+  </footer>
+</body>
+</html>
+
+
+<!-- FILE: README.md -->
+<!--# ChanceWrites - Static Multi-page Portfolio
+
+This is a simple 3-page static site (Home, Portfolio, Contact) built with HTML and TailwindCSS CDN. It's ready to host on GitHub Pages or Netlify.
+
+## How to use
+1. Place site files in a folder called `ChanceWrites`.
+2. Add your `output` files (PDF/DOCX) to the server or the same folder and update links on `portfolio.html`.
+3. Deploy to GitHub Pages or Netlify by pushing the folder to a repo and enabling Pages/Netlify deploy.
+
+## Customization
+- Replace `chance@example.com` with your real email in `contact.html`.
+- Update the Fiverr link if it changes.
+- Add or remove portfolio cards in `portfolio.html` as you produce more samples. -->
+
+
+<!-- END OF PROJECT -->
